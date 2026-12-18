@@ -1,0 +1,14 @@
+name = "lean_graphs_self_centered"
+defaultTargets = ["SelfCentered"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "Wowii84"
+git = "https://github.com/ProblemHunter/wowii84-lean"
+rev = "2138266fcbf00450418914aa94c52126879a622f"
+
+[[lean_lib]]
+name = "SelfCentered"
